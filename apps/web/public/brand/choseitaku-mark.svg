@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="长星拓">
+  <title>长星拓</title>
+  <defs>
+    <linearGradient id="cx-mint" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A7FFE4"/>
+      <stop offset="0.45" stop-color="#00D992"/>
+      <stop offset="1" stop-color="#00915E"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#cx-mint)" stroke-width="26" stroke-linecap="round">
+    <path d="M68.6 313.2 A196 196 0 0 1 313.2 68.6"/>
+    <path d="M443.4 198.8 A196 196 0 0 1 198.8 443.4"/>
+  </g>
+  <path d="M256 132 C262 194 307 250 380 256 C318 262 262 318 256 380 C250 318 194 262 124 256 C186 250 250 194 256 132 Z" fill="url(#cx-mint)"/>
+  <path d="M394.6 87.4 C396.6 101.4 410.6 115.4 424.6 117.4 C410.6 119.4 396.6 133.4 394.6 147.4 C392.6 133.4 378.6 119.4 364.6 117.4 C378.6 115.4 392.6 101.4 394.6 87.4 Z" fill="#A7FFE4"/>
+</svg>
